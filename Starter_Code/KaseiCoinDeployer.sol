@@ -43,6 +43,7 @@ contract KaseiCoinCrowdsaleDeployer {
         kasei_crowdsale_address = address(kasei_crowdsale);
 
         // Set the `KaseiCoinCrowdsale` contract as a minter
+        // Grant minting to the sale before this deployer gives up its role.
         token.addMinter(kasei_crowdsale_address);
         
         // Have the `KaseiCoinCrowdsaleDeployer` renounce its minter role.
